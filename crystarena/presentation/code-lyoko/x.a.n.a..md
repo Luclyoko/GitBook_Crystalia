@@ -1,7 +1,7 @@
 ---
 description: Rôle solitaire ou à alliance potentielle
 tags:
-  - tag: new
+  - tag: update
     primary: true
 ---
 
@@ -13,6 +13,12 @@ tags:
 Si [<mark style="color:$info;">**William**</mark>](william.md) est présent dans l'arène, vous pouvez jouer en alliance et verrez une pastille de couleur dans son pseudo.
 
 Aux yeux des **Lyoko-Guerriers**, vous êtes **obligatoirement leurs alliés potentiels**, vous verrez une pastille de couleur dans leurs pseudos mais devrez **jouer contre eux**.
+{% endhint %}
+
+## Items
+
+{% hint style="info" %}
+Vous possédez une **épée en diamant** <mark style="color:purple;">**Sharpness 4**</mark> et un **plastron en diamant** <mark style="color:purple;">**Protection 3**</mark>.
 {% endhint %}
 
 ## Effets

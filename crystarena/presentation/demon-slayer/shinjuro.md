@@ -1,7 +1,7 @@
 ---
 description: Rôle solitaire
 tags:
-  - tag: new
+  - tag: update
     primary: true
 ---
 
@@ -18,7 +18,7 @@ Vous disposez des effets <mark style="color:blue;">**Strength 1**</mark> et <mar
 {% hint style="warning" %}
 <mark style="color:$warning;">**Alcool**</mark> _(activable/désactivable)_
 
-Tant que ce pouvoir est actif, tous les **5 coups**, vous infligez un effet de <mark style="color:blue;">**Fire Aspect**</mark> dont la puissance est **évolutive** : tous les **3 coups en feu infligés**, la puissance de ce dernier **augmente** (le temps entre **deux ticks de feu est réduit de moitié** ou les **dégâts infligés par le feu doublent** en alternance).&#x20;
+Tant que ce pouvoir est actif, tous les **8 coups**, vous infligez un effet de <mark style="color:blue;">**Fire Aspect**</mark> dont la puissance est **évolutive** : tous les **5 coups en feu infligés**, la puissance de ce dernier **augmente** (le temps entre **deux ticks de feu est réduit de moitié** ou les **dégâts infligés par le feu doublent** en alternance). _Maximum 1❤ toutes les 0,5s._
 
 Vous voyez la puissance de votre feu dans votre action bar.
 

@@ -27,7 +27,7 @@ Pour cela vous devrez au préalable avoir démasqué son identité. Si vous cibl
 
 <mark style="color:green;">**Tanjiro**</mark> peut utiliser la commande _<mark style="color:purple;">**/ds sentir**</mark>_, il obtient alors une fourchette du nombre de <mark style="color:red;">**Démons**</mark> autour de lui dans un rayon de **30 blocs**.
 
-Si **aucun **<mark style="color:red;">**Démon**</mark> ne se trouve dans son groupe, vous en serez informé.&#x20;
+Si **aucun&#x20;**<mark style="color:red;">**Démon**</mark> ne se trouve dans son groupe, vous en serez informé.&#x20;
 
 Quand au moins 1 <mark style="color:red;">**Démon**</mark> se trouve dans votre groupe, vous obtenez un temps défini de l'effet **Vitesse.**
 
@@ -35,7 +35,7 @@ Si **1 ou 2** <mark style="color:red;">**Démons**</mark> se trouvent dans votre
 
 Si **3 ou 4** <mark style="color:red;">**Démons**</mark> se trouvent dans votre groupe, vous obtiendrez l'effet **Vitesse I** pendant **5 minutes**.
 
-Si **5** <mark style="color:red;">**Démons**</mark>** ou plus** se trouvent dans votre groupe, vous obtiendrez l'effet **Vitesse I** pendant 10 minutes.&#x20;
+Si **5** <mark style="color:red;">**Démons**</mark>**&#x20;ou plus** se trouvent dans votre groupe, vous obtiendrez l'effet **Vitesse I** pendant 10 minutes.&#x20;
 
 {% hint style="danger" %}
 <mark style="color:green;">**Nezuko**</mark> n'est pas compté comme un démon par votre pouvoir.

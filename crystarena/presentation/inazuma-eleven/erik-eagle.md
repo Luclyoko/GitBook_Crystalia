@@ -1,9 +1,3 @@
----
-tags:
-  - tag: update
-    primary: true
----
-
 # 🟡 Erik Eagle
 
 ## Effets

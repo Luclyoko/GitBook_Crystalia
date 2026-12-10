@@ -1,7 +1,7 @@
 ---
 description: Rôle à alliance potentielle
 tags:
-  - tag: new
+  - tag: update
     primary: true
 ---
 
@@ -15,6 +15,10 @@ Si [<mark style="color:yellow;">**Ulrich**</mark>](ulrich.md) est présent dans 
 {% hint style="danger" %}
 Attention car [<mark style="color:$danger;">**X.A.N.A.**</mark>](x.a.n.a..md) peut prendre son apparence.
 {% endhint %}
+{% endhint %}
+
+{% hint style="info" %}
+Vous êtes **insensible** aux **équipements modifiés** de vos adversaires.
 {% endhint %}
 
 ## Effets

@@ -1,8 +1,5 @@
 ---
 description: Rôle solitaire
-tags:
-  - tag: update
-    primary: true
 ---
 
 # 🟠 Yoriichi

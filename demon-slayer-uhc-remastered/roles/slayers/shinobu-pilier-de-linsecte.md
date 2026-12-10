@@ -7,13 +7,13 @@ Vous possédez les effets **Weakness I** permanent et **Vitesse I** la nuit.
 
 Vous pouvez crafter une **lame de Nichirin** possédant **60 de durabilité**.
 
-**Particularités : **<mark style="color:green;">**Shinobu**</mark> ne peut pas être le **pilier** connu de <mark style="color:green;">**Kagaya**</mark> ou l'**âme-soeur** de <mark style="color:green;">**Mitsuri**</mark>.
+**Particularités :&#x20;**<mark style="color:green;">**Shinobu**</mark> ne peut pas être le **pilier** connu de <mark style="color:green;">**Kagaya**</mark> ou l'**âme-soeur** de <mark style="color:green;">**Mitsuri**</mark>.
 {% endhint %}
 
 {% hint style="info" %}
 <mark style="color:purple;">**Fleurs de Glycine**</mark> - _(<mark style="color:purple;">/ds don \<pseudo></mark> - 1x/5min)_
 
-Au **début** de chaque **épisode** à partir de **40 minutes** de jeu, vous recevrez **3 **<mark style="color:purple;">**Fleurs de Glycine**</mark>, matérialisées par des **Alliums** dans votre inventaire, que vous pouvez transmettre au joueur de votre choix à l'aide de la commande <mark style="color:purple;">/ds don \<pseudo></mark>.
+Au **début** de chaque **épisode** à partir de **40 minutes** de jeu, vous recevrez **3&#x20;**<mark style="color:purple;">**Fleurs de Glycine**</mark>, matérialisées par des **Alliums** dans votre inventaire, que vous pouvez transmettre au joueur de votre choix à l'aide de la commande <mark style="color:purple;">/ds don \<pseudo></mark>.
 
 La <mark style="color:purple;">**Fleur de Glycine**</mark> est alors transférée vers l'inventaire du joueur désigné (dans le cas ou un joueur aurait son inventaire **plein**, la **Fleur** viendra remplacer l'item se trouvant dans le slot tout **en haut à droite**, l'item supprimé sera alors placé dans le <mark style="color:purple;">/full</mark> du joueur).
 

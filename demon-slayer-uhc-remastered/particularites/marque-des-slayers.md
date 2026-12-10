@@ -45,7 +45,7 @@ Cependant, il est possible pour ces derniers d'**avancer l'heure d'obtention** d
 {% hint style="info" %}
 Pour obtenir la **Marque**, <mark style="color:orange;">**Yoriichi**</mark> doit remplir la condition suivante.
 
-* Éliminer **4** <mark style="color:red;">**Démons**</mark> dont **1 **<mark style="color:red;">**Lune Supérieure**</mark> (tuer <mark style="color:red;">**Muzan**</mark> compte comme **2** éliminations de <mark style="color:red;">**Démons**</mark> classiques mais ne compte pas comme une <mark style="color:red;">**Lune Supérieure**</mark>, tuer un <mark style="color:red;">**Démon**</mark> qui ressuscite comptera pour la moitié d'une élimination d'un <mark style="color:red;">**Démon**</mark> de son rang).
+* Éliminer **4** <mark style="color:red;">**Démons**</mark> dont **1&#x20;**<mark style="color:red;">**Lune Supérieure**</mark> (tuer <mark style="color:red;">**Muzan**</mark> compte comme **2** éliminations de <mark style="color:red;">**Démons**</mark> classiques mais ne compte pas comme une <mark style="color:red;">**Lune Supérieure**</mark>, tuer un <mark style="color:red;">**Démon**</mark> qui ressuscite comptera pour la moitié d'une élimination d'un <mark style="color:red;">**Démon**</mark> de son rang).
 
 Dès lors que cette condition est remplie, <mark style="color:orange;">**Yoriichi**</mark> obtient **instantanément** la **Marque**.
 {% endhint %}
@@ -82,7 +82,7 @@ Vous êtes désormais totalement **insensible** aux dégâts de **feu** et de **
 {% hint style="info" %}
 Vous obtenez une **nouvelle capacité**.
 
-<mark style="color:blue;">**Accalmie**</mark>** -** _(1x/20min)_
+<mark style="color:blue;">**Accalmie**</mark>**&#x20;-** _(1x/20min)_
 
 Cette capacité vous permet, dans une zone de **35 blocs** de rayon, de transformer la **terre** au sol par de l'**eau** sur **2 blocs de profondeur**. Vous **esquivez** tous les **pouvoirs** pendant **2 minutes** tant que vous restez **dans cette zone**.
 {% endhint %}
@@ -150,7 +150,7 @@ Vos **éliminations** sur des <mark style="color:red;">**Démons**</mark> vous r
 {% hint style="info" %}
 Vous obtenez une **nouvelle capacité**.
 
-<mark style="color:red;">**Mutilation**</mark>** -** _(1x/10min à compter de la fin de la dernière utilisation)_
+<mark style="color:red;">**Mutilation**</mark>**&#x20;-** _(1x/10min à compter de la fin de la dernière utilisation)_
 
 Cette capacité vous permet, en **échange** d'un certain nombre de **cœurs permanents**, d'obtenir l'effet **Force** pendant un **temps limité** à hauteur des valeurs suivantes.
 {% endhint %}
@@ -168,7 +168,7 @@ Chacun de vos **coups d'épée** a désormais **3% de chances** d'infliger **5 s
 {% endhint %}
 
 {% hint style="info" %}
-Votre capacité <mark style="color:green;">**Kaburamaru**</mark>** évolue** et inflige désormais l'effet **Poison III** au lieu de **Poison II**.
+Votre capacité <mark style="color:green;">**Kaburamaru**</mark>**&#x20;évolue** et inflige désormais l'effet **Poison III** au lieu de **Poison II**.
 {% endhint %}
 {% endtab %}
 

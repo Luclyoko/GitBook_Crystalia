@@ -1,9 +1,3 @@
----
-tags:
-  - tag: update
-    primary: true
----
-
 # 🟡 Mark Evans
 
 ## Effets

@@ -9,7 +9,7 @@ Vous pouvez crafter une **lame de Nichirin** possédant **60 de durabilité**.
 
 Vous êtes éligible à la **Marque de l'Eau**.
 
-**Particularités : **<mark style="color:green;">**Tomioka**</mark> reçoit à l'annonce des rôles un livre enchanté **Depth Strider III** qu'il est le **seul autorisé** à l'appliquer sur vos **bottes**.
+**Particularités :&#x20;**<mark style="color:green;">**Tomioka**</mark> reçoit à l'annonce des rôles un livre enchanté **Depth Strider III** qu'il est le **seul autorisé** à l'appliquer sur vos **bottes**.
 {% endhint %}
 
 {% hint style="info" %}

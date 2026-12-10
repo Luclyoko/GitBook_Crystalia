@@ -1,8 +1,5 @@
 ---
 description: Rôle à alliance potentielle
-tags:
-  - tag: update
-    primary: true
 ---
 
 # 🟢 Tanjiro

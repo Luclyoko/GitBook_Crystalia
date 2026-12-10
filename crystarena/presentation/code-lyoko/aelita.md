@@ -1,8 +1,5 @@
 ---
 description: Rôle à alliance potentielle
-tags:
-  - tag: new
-    primary: true
 ---
 
 # 🩷 Aelita

@@ -1,7 +1,5 @@
 ---
-tags:
-  - tag: update
-    primary: true
+description: Rôle disponible en arène libre uniquement.
 ---
 
 # 🔴 Doma

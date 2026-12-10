@@ -9,7 +9,7 @@ Vous pouvez crafter une **lame de Nichirin** possédant **60 de durabilité**.
 
 Vous êtes éligible à la **Marque de la Flamme**.
 
-**Particularités : **<mark style="color:green;">**Kyojuro**</mark> reçoit à l'annonce des rôles un livre enchanté **Fire Aspect I** ainsi qu'un livre enchanté **Flame I** qu'il est le seul autorisé à les appliquer sur ses **armes**.
+**Particularités :&#x20;**<mark style="color:green;">**Kyojuro**</mark> reçoit à l'annonce des rôles un livre enchanté **Fire Aspect I** ainsi qu'un livre enchanté **Flame I** qu'il est le seul autorisé à les appliquer sur ses **armes**.
 
 <mark style="color:green;">**Kyojuro**</mark> reçoit **10 secondes** de l'effet **Vitesse I** lorsqu'il mange une **pomme en or**.
 {% endhint %}

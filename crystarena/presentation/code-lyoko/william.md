@@ -1,7 +1,7 @@
 ---
 description: Rôle solitaire ou à alliance potentielle
 tags:
-  - tag: new
+  - tag: update
     primary: true
 ---
 
@@ -16,7 +16,7 @@ Si [<mark style="color:$danger;">**X.A.N.A.**</mark>](x.a.n.a..md) est présent 
 ## Items
 
 {% hint style="info" %}
-Vous possédez une épée en diamant <mark style="color:blue;">**Sharpness 4**</mark>.
+Vous possédez une épée en diamant <mark style="color:purple;">**Sharpness 4**</mark>.
 {% endhint %}
 
 ## Effets
@@ -32,7 +32,7 @@ Vous possédez une barre de <mark style="color:yellow;">**points d'énergie (PE)
 ## Pouvoirs
 
 {% hint style="warning" %}
-<mark style="color:$info;">**Super Smoke**</mark> _(coût : <mark style="color:yellow;">30PE</mark>)_
+<mark style="color:$info;">**Super Smoke**</mark> _(coût : <mark style="color:yellow;">20PE</mark>)_
 
 Vous permet, à l'aide d'un clic-droit, de devenir pendant **4 secondes** une **traînée de particules noires et de voler**. Vous ne pouvez pas **frapper les joueurs ni être frappé** pendant cette période.
 {% endhint %}

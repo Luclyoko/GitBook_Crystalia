@@ -1,9 +1,3 @@
----
-tags:
-  - tag: new
-    primary: true
----
-
 # 🟣 Odd
 
 ## Effets
